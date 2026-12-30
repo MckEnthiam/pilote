@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="service_desc">Permet à Claude de lire l\'écran et de faire des gestes à ta place, seulement quand tu as appuyé sur Démarrer dans Pilote.</string>
+  <color name="paper">#FAF9F6</color>
+  <color name="ic_bg">#1D5C4A</color>
+  <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:colorAccent">#1D5C4A</item>
+    <item name="android:colorPrimary">#1D5C4A</item>
+    <item name="android:windowBackground">@color/paper</item>
+  </style>
+</resources>

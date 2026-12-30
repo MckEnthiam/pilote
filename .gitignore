@@ -1,0 +1,9 @@
+out/
+dist/
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.pem
+.DS_Store
+.idea/
